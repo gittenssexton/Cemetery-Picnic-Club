@@ -68,7 +68,8 @@ This is an architecture proposal, not a statement that these services are provis
 
 - GitHub: https://github.com/gittenssexton/Cemetery-Picnic-Club
 - Google Drive: https://drive.google.com/drive/folders/10kQDrxfn097oa4XRGe7_ee44zR9bJ2OW
-- Cloudflare Worker (provided deployment address; current operational status not verified): https://cemeterypicnicclub.gittens-sexton.workers.dev/
+- Cloudflare Worker (Pine Grove field notebook prototype; verified loading 2026-12-12): https://cemetery-picnic-club.gittens-sexton.workers.dev/
+  (The similarly named `cemeterypicnicclub` Worker is an empty "Hello World" placeholder, not the app.)
 
 ## Status
 
